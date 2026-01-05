@@ -1,0 +1,31 @@
+{
+  "name": "framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.2",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.4.1",
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/mongodb": "^4.0.7",
+    "@types/mssql": "^9.1.8",
+    "easy-soap-request": "^5.7.0",
+    "fetch-to-curl": "^0.6.0",
+    "jsonpath": "^1.1.1",
+    "mongodb": "^6.20.0",
+    "mssql": "^12.0.0",
+    "xml-formatter": "^3.6.7"
+  }
+}

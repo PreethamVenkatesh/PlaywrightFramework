@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",   //TypeScript will compile your code to the latest version of JavaScript (ESNext) that Node.js supports.
+    "module": "CommonJS", //Sets the module system TypeScript uses when outputting JavaScript.
+    "esModuleInterop": true,  //Allows interoperability between CommonJS and ES module imports.
+    "moduleResolution": "Node", //Tells TypeScript how to find modules when resolving imports.
+    "skipLibCheck": true,     //Skips type checking of all .d.ts (declaration) files.
+    "outDir": "../tests-out", //Specifies where the compiled JavaScript files should be placed.
+    "types": ["node", "@playwright/test"],  //Includes type definitions for Node.js and Playwright.
+    "allowSyntheticDefaultImports": true    //Lets you import default from a module even if it doesn’t actually export a default.
+  },
+  // "include": ["tests/**/*.ts", "page-objects/**/*.ts", "utils/**/*.ts"]
+}
